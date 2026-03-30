@@ -1,6 +1,4 @@
-plotly
 streamlit
-folium
-branca
-pandas
-numpy
+streamlit-folium
+
+
