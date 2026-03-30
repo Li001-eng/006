@@ -5,7 +5,7 @@ from folium import plugins
 import random
 
 # ================== 页面配置 ==================
-st.set_page_page_config(layout="wide")
+st.set_page_config(layout="wide")
 st.title("心跳包接收系统 - 3D地图规划模块")
 
 # ================== 初始化地图 ==================
